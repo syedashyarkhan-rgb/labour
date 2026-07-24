@@ -21,8 +21,7 @@ A Full Stack Industrial Company Management System built with HTML, CSS, JavaScri
 - Admin Role Authorization
 - Protected Routes
 - Create, Read, Update & Delete (CRUD)
-- Add New Records
-- Update Existing Records
+  Update Existing Records
 - Delete Records
 - REST API Integration
 - GET API
