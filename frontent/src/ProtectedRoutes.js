@@ -2,7 +2,7 @@
 import { Outlet,Navigate } from "react-router-dom";
 import AuthContext from "./AuthContext";
 import { useContext } from "react";
-import Dashboard from "./Dashboard";
+// import Dashboard from "./Dashboard";
 
 const ProtectedRoutes = () => {
     // const user = null
