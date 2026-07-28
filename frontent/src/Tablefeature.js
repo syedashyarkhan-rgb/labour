@@ -4,7 +4,12 @@ import React, { useEffect, useState } from 'react'
 export default function Tablefeature() {
     const[feature,setFeature]=useState([]);
      useEffect(()=>{
-        Axios.get("http://localhost:3000/feature")
+        Axios.get("http://localhost:3000/feature",
+            {
+ headers:{
+   Authorization:`Bearer ${localStorage.getItem("token")}`
+ }
+})
         .then(res => setFeature(res.data))
         },[])
              const dodel = (ind) => {

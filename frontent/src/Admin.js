@@ -1,4 +1,4 @@
-import { useContext, useState } from "react";
+import { useContext } from "react";
 // import { AuthProvider, useAuth } from "./AuthProvider";
 import { Link, useNavigate } from "react-router-dom";
 import AuthContext from "./AuthContext";
@@ -628,7 +628,7 @@ export default function Admin() {
 
     {/* <!-- Footer --> */}
     <footer className="site-footer">
-        <p>Copyright © 2026 Your Company. Designed by <a href="https://templatemo.com" target="_blank" rel="nofollow">TemplateMo</a></p>
+        <p>Copyright © 2026 Your Company. Designed by <a href="https://templatemo.com" target="_blank" rel="noreferrer">TemplateMo</a></p>
     </footer>
 
   

@@ -5,7 +5,12 @@ import Axios  from 'axios';
 export default function Tablecarousel1() {
       const [carousels,setCarousels]=useState([]);
     useEffect(()=>{
-        Axios.get("http://localhost:3000/carousel2")
+        Axios.get("http://localhost:3000/carousel2",
+            {
+ headers:{
+   Authorization:`Bearer ${localStorage.getItem("token")}`
+ }
+})
         .then(res => setCarousels(res.data))
         },[])
 

@@ -6,7 +6,12 @@ export default function Tablecontact() {
 
     
       useEffect(()=>{
-        Axios.get("http://localhost:3000/contact")
+        Axios.get("http://localhost:3000/contact",
+            {
+ headers:{
+   Authorization:`Bearer ${localStorage.getItem("token")}`
+ }
+})
         .then(res => setContact(res.data))
         },[])
 

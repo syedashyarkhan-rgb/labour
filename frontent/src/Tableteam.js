@@ -5,7 +5,12 @@ import Axios  from 'axios';
 export default function Tableteam() {
     const[team,setTeam]=useState([]);
       useEffect(()=>{
-        Axios.get("http://localhost:3000/team1")
+        Axios.get("http://localhost:3000/team1",
+            {
+ headers:{
+   Authorization:`Bearer ${localStorage.getItem("token")}`
+ }
+})
         .then(res => setTeam(res.data))
         },[])
              const dodel = (ind) => {

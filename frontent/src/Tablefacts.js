@@ -5,7 +5,12 @@ import "./table.css"
 export default function Tablefacts() {
     const[facts,setFacts]=useState([]);
      useEffect(()=>{
-        Axios.get("http://localhost:3000/facts")
+        Axios.get("http://localhost:3000/facts",
+            {
+ headers:{
+   Authorization:`Bearer ${localStorage.getItem("token")}`
+ }
+})
         .then(res => setFacts(res.data))
         },[])
              const dodel = (ind) => {

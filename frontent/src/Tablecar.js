@@ -4,7 +4,13 @@ import "./table.css"
 export default function Tablecar() {
     const [carousels,setCarousels]=useState([]);
     useEffect(()=>{
-        Axios.get("http://localhost:3000/carousel")
+        Axios.get("http://localhost:3000/carousel",
+            {
+ headers:{
+   Authorization:`Bearer ${localStorage.getItem("token")}`
+ }
+})
+        
         .then(res => setCarousels(res.data))
         },[])
         

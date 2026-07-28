@@ -4,7 +4,11 @@ import React, { useEffect, useState } from 'react'
 export default function Tableabout() {
     const [about,setAbout]=useState([]);
      useEffect(()=>{
-        Axios.get("http://localhost:3000/about")
+        Axios.get("http://localhost:3000/about",{
+ headers:{
+   Authorization:`Bearer ${localStorage.getItem("token")}`
+ }
+})
         .then(res => setAbout(res.data))
         },[])
      const dodel = (ind) => {

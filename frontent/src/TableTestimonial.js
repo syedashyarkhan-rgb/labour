@@ -4,7 +4,12 @@ import React, { useEffect, useState } from 'react'
 export default function TableTestimonial() {
     const [test,setTest]=useState([])
       useEffect(()=>{
-        Axios.get("http://localhost:3000/testimonial")
+        Axios.get("http://localhost:3000/testimonial",
+            {
+ headers:{
+   Authorization:`Bearer ${localStorage.getItem("token")}`
+ }
+})
         .then(res => setTest(res.data))
         },[])
 

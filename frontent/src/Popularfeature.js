@@ -20,18 +20,37 @@ export default function Popularfeature() {
 
 
     {/* <!-- Page Header Start --> */}
-    <div class="container-fluid page-header py-5 mb-5 wow fadeIn" data-wow-delay="0.1s">
-        <div class="container py-5">
-            <h1 class="display-3 text-white animated slideInRight">Features</h1>
-            <nav aria-label="breadcrumb">
-                <ol class="breadcrumb animated slideInRight mb-0">
-                    <li class="breadcrumb-item"><a href="#">Home</a></li>
-                    <li class="breadcrumb-item"><a href="#">Pages</a></li>
-                    <li class="breadcrumb-item active" aria-current="page">Features</li>
-                </ol>
-            </nav>
-        </div>
+   <div className="container-fluid page-header py-5 mb-5 wow fadeIn" data-wow-delay="0.1s">
+
+    <div className="container py-5">
+
+        <h1 className="display-3 text-white animated slideInRight">
+            Features
+        </h1>
+
+        <nav aria-label="breadcrumb">
+
+            <ol className="breadcrumb animated slideInRight mb-0">
+
+                <li className="breadcrumb-item">
+                    <a href="/">Home</a>
+                </li>
+
+                <li className="breadcrumb-item">
+                    <a href="/pages">Pages</a>
+                </li>
+
+                <li className="breadcrumb-item active" aria-current="page">
+                    Features
+                </li>
+
+            </ol>
+
+        </nav>
+
     </div>
+
+</div>
     {/* <!-- Page Header End --> */}
 
 

@@ -4,7 +4,12 @@ import React, { useEffect, useState } from 'react'
 export default function Tableservices() {
     const[service,setService]=useState([]);
       useEffect(()=>{
-        Axios.get("http://localhost:3000/service")
+        Axios.get("http://localhost:3000/service",
+            {
+ headers:{
+   Authorization:`Bearer ${localStorage.getItem("token")}`
+ }
+})
         .then(res => setService(res.data))
         },[])
              const dodel = (ind) => {
