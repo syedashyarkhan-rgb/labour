@@ -21,9 +21,9 @@ export default function Services() {
                     return(
                          <div className="col-md-6 col-lg-4 wow fadeInUp" data-wow-delay="0.1s">
                     <div className="service-item">
-                        <img className="img-fluid" src={"img/"+v.src} alt=""/>
+                        <img className="img-fluid" src={"img/"+v.src} alt="Service"/>
                         <div className="service-img">
-                            <img className="img-fluid" src={"img/"+v.pic} alt=""/>
+                            <img className="img-fluid" src={"img/"+v.pic} alt="Service"/>
                         </div>
                         <div className="service-detail">
                             <div className="service-title">

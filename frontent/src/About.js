@@ -19,10 +19,10 @@ export default function About() {
                          <div className="col-lg-6">
                     <div className="row gx-3 h-100">
                         <div className="col-6 align-self-start wow fadeInUp" data-wow-delay="0.1s">
-                            <img className="img-fluid" src={"img/"+v.src}/>
+                            <img className="img-fluid" src={"img/"+v.src} alt='About'/>
                         </div>
                         <div className="col-6 align-self-end wow fadeInDown" data-wow-delay="0.1s">
-                            <img className="img-fluid" src={"img/"+v.pic}/>
+                            <img className="img-fluid" src={"img/"+v.pic} alt='About'/>
                         </div>
                     </div>
                 </div>

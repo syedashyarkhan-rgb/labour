@@ -57,7 +57,7 @@ export default function Project() {
             return(
                  <div className="col-md-4">
             <div className="project-item">
-              <img className="img-fluid" src={"/img/"+val.src} alt="" />
+              <img className="img-fluid" src={"/img/"+val.src} alt="Project" />
               <h5 className="text-primary text-center mt-2">{val.title}</h5>
             </div>
           </div>
