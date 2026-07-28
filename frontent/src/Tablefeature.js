@@ -342,7 +342,7 @@ export default function Tablefeature() {
                   <td>{item.icon3}</td>
                   <td>{item.title3}</td>
                   <td>{item.paragraph3}</td>
-                  <td><a href='#' onClick={()=>dodel(item.id)}>delete</a></td>
+                  <td><a href='/' onClick={(e)=>{e.preventDefault(); dodel(item.id)}}>delete</a></td>
                    <td><a href={"/singlefeature/" + item.id}>Edit</a></td>
               </tr>
             })

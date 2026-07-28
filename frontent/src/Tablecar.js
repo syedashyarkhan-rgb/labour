@@ -327,7 +327,7 @@ export default function Tablecar() {
                   <td>{item.name}</td>
                   <td>{item.heading}</td>
                   <td>{item.button}</td>
-                  <td><a href='#' onClick={()=>dodel(item.id)}>delete</a></td>
+                  <td><a href='/' onClick={(e)=>{e.preventDefault(); dodel(item.id)}}>delete</a></td>
                   <td><a href={"/singlecarousel/" + item.id}>Edit</a></td>
               </tr>
             })

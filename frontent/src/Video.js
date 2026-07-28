@@ -14,8 +14,8 @@ export default function Video() {
                 <div className="modal-body">
                     {/* <!-- 16:9 aspect ratio --> */}
                     <div className="ratio ratio-16x9">
-                        <iframe className="embed-responsive-item" src="" id="video" allowfullscreen
-                            allowscriptaccess="always" allow="autoplay"></iframe>
+                        <iframe title='Youtube Video' className="embed-responsive-item" src="" id="video" allowFullscreen
+                             allow="autoplay"></iframe>
                     </div>
                 </div>
             </div>

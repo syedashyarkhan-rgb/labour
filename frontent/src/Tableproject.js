@@ -320,7 +320,7 @@ export default function Tableproject() {
                   <td>{item.src}</td>
                   <td>{item.title}</td>
                 
-                  <td><a href='#' onClick={()=>dodel(item.id)}>delete</a></td>
+                  <td><a href='/' onClick={(e)=>{e.preventDefault(); dodel(item.id)}}>delete</a></td>
                    <td><a href={"/singleproject/" + item.id}>Edit</a></td>
               </tr>
             })

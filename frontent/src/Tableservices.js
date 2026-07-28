@@ -325,7 +325,7 @@ export default function Tableservices() {
                   <td>{item.title}</td>
                   <td>{item.para}</td>
                   <td>{item.button}</td>
-                  <td><a href='#' onClick={()=>dodel(item.id)}>delete</a></td>
+                  <td><a href='/' onClick={(e)=>{e.preventDefault(); dodel(item.id)}}>delete</a></td>
                   <td><a href={"/singleservice/" + item.id}>Edit</a></td>
               </tr>
             })

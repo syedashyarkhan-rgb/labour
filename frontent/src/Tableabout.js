@@ -357,7 +357,7 @@ export default function Tableabout() {
                   <td>{item.icon2}</td>
                   <td>{item.callname}</td>
                   <td>{item.pnumber}</td>
-                  <td><a href='#' onClick={()=>dodel(item.id)}>delete</a></td>
+                  <td><a href='/' onClick={(e)=>{e.preventDefault();dodel(item.id)}}>delete</a></td>
                   <td><a href={"/singleabout/" + item.id}>Edite</a></td>
                  
               </tr>

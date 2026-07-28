@@ -326,7 +326,7 @@ export default function Tablecontact() {
                   <td>{item.number}</td>
                   <td>{item.button}</td>
                  
-                  <td><a href='#' onClick={()=>dodel(item.id)}>delete</a></td>
+                  <td><a href='/' onClick={(e)=> {e.preventDefault(); dodel(item.id)}}>delete</a></td>
                   <td><a href={"/singlecontact/" + item.id}>Edit</a></td>
               </tr>
             })

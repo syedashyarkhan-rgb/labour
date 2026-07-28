@@ -322,7 +322,7 @@ export default function TableTestimonial() {
                   <td>{item.para}</td>
                   <td>{item.title}</td>
                   <td>{item.name}</td>
-                  <td><a href='#' onClick={()=>dodel(item.id)}>delete</a></td>
+                  <td><a href='/' onClick={(e)=>{ e.preventDefault(); dodel(item.id)}}>delete</a></td>
                   <td><a href={"/singletestimonial/" + item.id}>Edit</a></td>
               </tr>
             })

@@ -328,7 +328,7 @@ export default function Tableteam() {
                   <td>{item.icon1}</td>
                   <td>{item.icon2}</td>
                   <td>{item.icon3}</td>
-                  <td><a href='#' onClick={()=>dodel(item.id)}>delete</a></td>
+                  <td><a href='/' onClick={(e)=>{ e.preventDefault();dodel(item.id)}}>delete</a></td>
                   <td><a href={"/singleteam/" + item.id}>Edit</a></td>
               </tr>
             })

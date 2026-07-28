@@ -323,7 +323,10 @@ export default function User() {
                   <td>{item.role}</td>
                   
                 
-                  <td><a href='#' onClick={()=>dodel(item.id)}>delete</a></td>
+                  <td><a href='/' onClick={(e)=> { e.preventDefault(); dodel(item.id)}}>delete</a></td>
+                  
+
+                  
                   {/* <td><a href={"/singleabout/" + item.id}>Edite</a></td> */}
               </tr>
             })
@@ -348,7 +351,7 @@ export default function User() {
 
     {/* <!-- Footer --> */}
     <footer className="site-footer">
-        <p>Copyright © 2026 Your Company. Designed by <a href="https://templatemo.com" target="_blank" rel="nofollow">TemplateMo</a></p>
+        <p>Copyright © 2026 Your Company. Designed by <a href="https://templatemo.com" target="_blank" rel="nofollow noopener noreferrer">TemplateMo</a></p>
     </footer>
 
    </>

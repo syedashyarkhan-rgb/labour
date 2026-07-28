@@ -319,7 +319,7 @@ export default function Tablefacts() {
                   <td>{item.icon}</td>
                   <td>{item.number}</td>
                   <td>{item.name}</td>
-                  <td><a href='#' onClick={()=>dodel(item.id)}>delete</a></td>
+                  <td><a href='/' onClick={(e)=>{e.preventDefault(); dodel(item.id)}}>delete</a></td>
                   <td><a href={"/singlefacts/" + item.id}>Edit</a></td>
               </tr>
             })
