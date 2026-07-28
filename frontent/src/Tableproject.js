@@ -1,6 +1,6 @@
 import Axios  from 'axios'
 import React, { useEffect, useState } from 'react'
-import Team from './Team'
+
 
 export default function Tableproject() {
     const[project,setProject]=useState([])
@@ -350,7 +350,7 @@ export default function Tableproject() {
 
     {/* <!-- Footer --> */}
     <footer className="site-footer">
-        <p>Copyright © 2026 Your Company. Designed by <a href="https://templatemo.com" target="_blank" rel="nofollow">TemplateMo</a></p>
+        <p>Copyright © 2026 Your Company. Designed by <a href="https://templatemo.com" target="_blank" rel="noreferrer">TemplateMo</a></p>
     </footer>
 
 
